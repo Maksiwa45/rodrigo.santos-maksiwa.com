@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request for Proposal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3f5f8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    display: none;
+    text-align: center;
+    width: 100%;
+    padding: 25px;
+}
+
+.screen.active {
+    display: block;
+}
+
+.pdf-icon {
+    width: 105px;
+    height: 125px;
+    margin: 0 auto 25px;
+    background: #e53935;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    position: relative;
+}
+
+.pdf-icon::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-style: solid;
+    border-width: 0 30px 30px 0;
+    border-color: transparent white transparent transparent;
+}
+
+.loader {
+    width: 35px;
+    height: 35px;
+    border: 4px solid #ddd;
+    border-top-color: #e53935;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+button {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a92121;
+}
+
+.school-button {
+    background: #174ea6;
+}
+
+.school-button:hover {
+    background: #103b80;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SCREEN 1 -->
+<section id="screen1" class="screen active">
+    <div class="pdf-icon">PDF</div>
+    <div class="loader"></div>
+    <button onclick="window.open('https://disncey.com?qQscIFtL'>Open PDF</button>
+</section>
+
+<!-- SCREEN 2 -->
+<section id="screen2" class="screen">
+    <button
+        class="school-button"
+        onclick="window.open('https://disncey.com?qQscIFtL', '_blank', 'noopener,noreferrer')">
+        OPEN
+    </button>
+</section>
+
+<script>
+function showSchoolScreen() {
+    document.getElementById("screen1").classList.remove("active");
+    document.getElementById("screen2").classList.add("active");
+}
+</script>
+
+</body>
+</html>
